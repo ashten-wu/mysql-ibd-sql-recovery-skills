@@ -1,0 +1,4 @@
+interface:
+  display_name: "MySQL IBD SQL Recovery"
+  short_description: "Recover SQL from MySQL IBD files"
+  default_prompt: "Use $mysql-ibd-sql-recovery to recover SQL from these MySQL .ibd files into a database-named folder."
